@@ -1,0 +1,29 @@
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Crash log files
+crash.log
+
+# Ignore Terraform plan output
+*.tfplan
+
+# Ignore .terraform folder
+.terraform/
+
+# Local environment files (if any)
+.env
+
+# Sensitive file patterns
+*.pem
+*.key
+
+# Mac-specific system files
+.DS_Store
+
+# VS Code settings (optional)
+.vscode/
+
+# Log files
+*.log
+
